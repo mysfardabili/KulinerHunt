@@ -6,11 +6,9 @@ import 'package:http/http.dart' as http;
 import '../models/location_model.dart';
 
 class ApiService {
-  // TODO(Persiapan): GANTI DENGAN URL MOCKAPI KELAS dari dosen/asisten.
-  // URL di bawah adalah contoh dari modul; datanya berisi koordinat acak,
-  // jadi marker bisa muncul jauh dari Indonesia.
+  // URL MockAPI kelas (resource "locations").
   static const String _baseUrl =
-      'https://69089e042d902d0651b114ba.mockapi.io/api/v1/locations';
+      'https://6b1b0a3711ecea21e8b6d92a.mockapi.io/locations';
 
   // GET: ambil daftar tempat makan
   Future<List<LocationModel>> getLocations() async {
